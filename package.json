@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@codemirror/lang-markdown": "^6.5.2",
-    "@mavnn/codemirror-lang-ink": "^0.10.1",
+    "@mavnn/codemirror-lang-ink": "^0.10.5",
     "@uiw/react-codemirror": "^4.25.13",
     "inkjs": "^2.4.0",
     "react": "^19.3.0",
